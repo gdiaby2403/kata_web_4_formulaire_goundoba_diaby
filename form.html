@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+</head>
+<body>
+    <form action="donnees-formulaire" method="post">
+    <ul>
+        <li>
+            <label for="first_name">Nom :</label>
+            <input type="text" id="first_name" name="user_first_name">
+        </li>
+        <li>
+            <label for="last_name">Prenom :</label>
+            <input type="text" id="last_name" name="user_last_name">
+        </li>
+        <li><label for="mail">E-mail :</label>
+            <input type="email" id="mail" name="user_mail">
+        </li>
+        <li>
+            <label for="msg">Message :</label>
+            <textarea id="msg" name="user_message"></textarea>
+        </li>
+    </ul>
+    <section>
+        <button type="submit">Envoyer mon message</button>
+    </section>
+    </form>
+</body>
+</html>
